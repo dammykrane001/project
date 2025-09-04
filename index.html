@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <style>
+     :root {
+            --primary-color: #0088ff;
+            --secondary-color: #022554;
+            --text-color: #333;
+            --light-bg: #f0f0f0;
+            --border-radius: 100px;
+            --box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+            
+        }
+        
+        body {
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+          .section-title {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+        
+        .section-title span {
+            color: var(--primary-color);
+        }
+        
+        .header {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo img {
+            height: 50px;
+       
+            
+        }
+      
+        .nav-menu {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-menu li {
+            margin: 0 15px;
+            position: relative;
+        }
+        
+        .nav-menu a {
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-menu a:hover {
+            color: var(--primary-color);
+        }
+        
+        .header-icons {
+            display: flex;
+            align-items: center;
+        }
+        
+        .header-icons a {
+            margin-left: 15px;
+            font-size: 18px;
+            background-color: #f6f6f6;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+        }
+        
+        .header-icons a:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        .cart-count {
+            position: absolute;
+            top: -5px;
+            right: -5px;
+            background-color: #fc005e;
+            color: white;
+            font-size: 12px;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+         .hero {
+            padding: 10px 0;
+            background-color: var(--light-bg);
+        }
+        
+        .hero-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .hero-content {
+            flex: 1;
+            padding-right: 30px;
+        }
+        
+        .hero-image {
+            flex: 1;
+            text-align: center;
+        }
+        
+        .hero-image img {
+            max-width: 100%;
+            animation: float 3s ease-in-out infinite;
+        }
+         @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+
+        .categories {
+            padding: 80px 0;
+        }
+        
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 20px;
+            margin-top: 40px;
+        }
+        
+        .category-card {
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .category-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .category-image {
+            width: 100%;
+            height: 150px;
+            object-fit: contain;
+            margin-bottom: 15px;
+        }
+        
+        
+    </style>
+</head>
+<body>
+     <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="#">
+                    <img src="./image/logo hh.png" alt="Gadgets Shop">
+                </a>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            
+            <div class="header-icons">
+                <a href="#"><i class="fas fa-heart"></i></a>
+                <a href="#" class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <a href="#"><i class="fas fa-search"></i></a>
+            </div>
+        </div>
+          <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Get <span>Best Device</span> With Lowest Price.</h1>
+                <p>iPad is a line of tablet computers designed, developed and marketed by Apple Inc., which run the iOS and iPad OS mobile operating systems.</p>
+                <a href="#" class="btn"><button>Explore now</button></a>
+            </div>
+            <div class="hero-image">
+                <img src="./image/img1-1.png" alt="Featured Product">
+            </div>
+        </div>
+    </section>
+     <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Shop by <span>Category</span></h2>
+            
+            <div class="categories-grid">
+                <div class="category-card">
+                    <img src="./image/cat2-1.jpg" alt="Headphones" class="category-image">
+                    <h3>Headphones</h3>
+                </div>
+                
+                <div class="category-card">
+                    <img src="./image/cat3-1.jpg" alt="Smart Phones" class="category-image">
+                    <h3>Smart Phones</h3>
+                </div>
+                
+                <div class="category-card">
+                    <img src="./image/cat5-1.jpg" alt="Laptops" class="category-image">
+                    <h3>Laptops</h3>
+                </div>
+                
+                <div class="category-card">
+                    <img src="./image/cat1-1.jpg" alt="Smart Watches" class="category-image">
+                    <h3>Smart Watches</h3>
+                </div>
+                
+                <div class="category-card">
+                    <img src="./image/cat4-1.jpg" alt="Tablets" class="category-image">
+                    <h3>Tablets</h3>
+                </div>
+            </div>
+        </div>
+</body>
+</html>
